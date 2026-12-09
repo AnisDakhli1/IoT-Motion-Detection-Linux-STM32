@@ -1,0 +1,22 @@
+[Unit]
+Description=OpenCV motion detection camera daemon
+After=network-online.target
+
+[Service]
+Type=simple
+User=motion
+Group=motion
+SupplementaryGroups=video
+Environment=PYTHONUNBUFFERED=1
+SyslogIdentifier=camwatch
+ExecStart=/usr/bin/python3 /opt/camwatch/detect.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=90
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

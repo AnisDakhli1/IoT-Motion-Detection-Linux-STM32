@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+*.bak*
+.pytest_cache/
+
+# Secrets
+.env
+*.env
+telegram.env
+secrets/
+
+# Surveillance recordings and archives
+recordings/
+archives/
+*.mp4
+*.avi
+*.mkv
+*.h264
+
+# Temporary files and logs
+*.log
+*.tmp
+*.lock
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
